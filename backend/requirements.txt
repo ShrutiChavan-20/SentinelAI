@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+python-dotenv
+tenacity
+circuitbreaker
+# Optional: install these manually if you have Python <=3.13 and an OpenAI key
+# crewai
+# langchain-openai
+# openai

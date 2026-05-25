@@ -1,0 +1,10 @@
+[
+  {"timestamp":"2024-01-15T14:30:00Z","level":"INFO","endpoint":"/api/orders","status_code":200,"latency_ms":134,"message":"Request completed","request_id":"req_a1b2c3"},
+  {"timestamp":"2024-01-15T14:30:02Z","level":"INFO","endpoint":"/api/auth","status_code":200,"latency_ms":88,"message":"Auth OK","request_id":"req_d4e5f6"},
+  {"timestamp":"2024-01-15T14:30:04Z","level":"INFO","endpoint":"/api/payments","status_code":200,"latency_ms":298,"message":"Payment processed","request_id":"req_g7h8i9"},
+  {"timestamp":"2024-01-15T14:32:07Z","level":"ERROR","endpoint":"/api/orders","status_code":503,"latency_ms":1204,"message":"Service error: upstream connection pool exhausted","request_id":"req_j1k2l3"},
+  {"timestamp":"2024-01-15T14:32:09Z","level":"ERROR","endpoint":"/api/orders","status_code":500,"latency_ms":987,"message":"Internal server error: db query timeout after 4200ms","request_id":"req_m4n5o6"},
+  {"timestamp":"2024-01-15T14:32:11Z","level":"ERROR","endpoint":"/api/orders","status_code":503,"latency_ms":1542,"message":"Service unavailable: no healthy upstream instances","request_id":"req_p7q8r9"},
+  {"timestamp":"2024-01-15T14:32:13Z","level":"WARN","endpoint":"/api/orders","status_code":504,"latency_ms":5000,"message":"Gateway timeout: db connection pool exhausted (100/100)","request_id":"req_s1t2u3"},
+  {"timestamp":"2024-01-15T14:32:15Z","level":"ERROR","endpoint":"/api/orders","status_code":503,"latency_ms":1398,"message":"Slow query detected: SELECT * FROM orders WHERE customer_id=? took 4.2s (missing index)","request_id":"req_v4w5x6"}
+]
